@@ -1,0 +1,176 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "type": "conversation",
+      "patterns": [
+        "^\\s*(hello|hi|hey|hiya|greetings|hello there|hi there|hey there)\\s*$"
+      ],
+      "responses": [
+        "Hi! What is your name?",
+        "Hello! What is your name?",
+        "Hey! What should I call you?"
+      ]
+    },
+    {
+      "tag": "lose_weight",
+      "type": "goal",
+      "patterns": [
+        "\\b(lose weight|losing weight|loose weight|loosing weight|weight loss|fat loss|slim down|slimming down|reduce weight|reducing weight|lose fat|losing fat|burn fat|burning fat|cut weight|cutting weight)\\b",
+        "\\b(lose weigth|losing weigth|lose wieght|losing wieght|weigth loss|wieght loss|fat los|slim|slimmer|skinny|skinnier|thin|thinner|lean|leaner)\\b",
+        "\\bi want to (be|become|get)\\s+(slim|slimmer|skinny|skinnier|thin|thinner|lean|leaner)\\b",
+        "\\bi want to (lose|loose|losing|reduce|reducing|burn|burning)\\s+(some\\s+)?(weight|weigth|wieght|fat|belly fat)\\b",
+        "\\bmy goal is\\s+(to\\s+)?(lose weight|losing weight|loose weight|slim down|lose fat|reduce weight|weight loss)\\b"
+      ],
+      "responses": [
+        "Got it {name}. Your main goal is losing weight.",
+        "Sure {name}. We will focus on losing weight.",
+        "Okay {name}. I have saved your goal as losing weight."
+      ]
+    },
+    {
+      "tag": "gain_weight",
+      "type": "goal",
+      "patterns": [
+        "\\b(gain weight|gaining weight|weight gain|put on weight|putting on weight|bulk up|bulking up|gain mass|gaining mass|gain size|gaining size|get bigger|getting bigger|get heavier|getting heavier|become bigger|becoming bigger|become heavier|becoming heavier)\\b",
+        "\\b(gain weigth|gaining weigth|gain wieght|gaining wieght|fat|bigger|heavier|underweight|too skinny|too thin|bulk|bulking|mass)\\b",
+        "\\bi want to (be|become|get)\\s+(fat|bigger|heavier|larger)\\b",
+        "\\bi want to (gain|gaining)\\s+(some\\s+)?(weight|weigth|wieght|mass|size)\\b",
+        "\\bmy goal is\\s+(to\\s+)?(gain weight|gaining weight|put on weight|bulk up|gain mass|weight gain)\\b"
+      ],
+      "responses": [
+        "Got it {name}. Your main goal is gaining weight.",
+        "Sure {name}. We will focus on healthy weight gain.",
+        "Okay {name}. I have saved your goal as gaining weight."
+      ]
+    },
+    {
+      "tag": "improve_stamina",
+      "type": "goal",
+      "patterns": [
+        "\\b(improve stamina|improving stamina|build stamina|building stamina|increase stamina|increasing stamina|better endurance|improve endurance|improving endurance|build endurance|building endurance|increase endurance|increasing endurance|improve cardio|improving cardio|build cardio|building cardio)\\b",
+        "\\b(stamina|endurance|cardio|aerobic fitness|fitness level|run longer|running longer|walk longer|walking longer|cycle longer|cycling longer|swim longer|swimming longer|breathe better|breathless|less tired|not get tired|tired easily)\\b",
+        "\\bi want to (improve|improving|build|building|increase|increasing)\\s+(my\\s+)?(stamina|endurance|cardio|fitness)\\b",
+        "\\bi want to (run|running|walk|walking|cycle|cycling|swim|swimming)\\s+longer\\b",
+        "\\bmy goal is\\s+(to\\s+)?(improve stamina|improving stamina|build stamina|building stamina|improve endurance|improve cardio)\\b"
+      ],
+      "responses": [
+        "Got it {name}. Your main goal is improving stamina.",
+        "Sure {name}. We will focus on building your stamina.",
+        "Okay {name}. I have saved your goal as improving stamina."
+      ]
+    },
+    {
+      "tag": "get_stronger",
+      "type": "goal",
+      "patterns": [
+        "\\b(strong|stronger|strength|get strong|get stronger|getting stronger|become strong|becoming strong|become stronger|becoming stronger|build strength|building strength|gain strength|gaining strength|strength training|build muscle|building muscle|gain muscle|gaining muscle|muscle|muscles|weights|lifting|lift|power)\\b",
+        "\\bi want to (be|become|get)\\s+(strong|stronger|muscular)\\b",
+        "\\bi want to (build|building|gain|gaining)\\s+(muscle|muscles|strength)\\b",
+        "\\bmy goal is\\s+(to\\s+)?(get stronger|getting stronger|build strength|building strength|build muscle|building muscle|gain muscle|gaining muscle)\\b"
+      ],
+      "responses": [
+        "Got it {name}. Your main goal is getting stronger.",
+        "Sure {name}. We will focus on building strength.",
+        "Okay {name}. I have saved your goal as getting stronger."
+      ]
+    },
+    {
+      "tag": "workout_ideas",
+      "type": "support",
+      "patterns": [
+        "\\b(workout ideas|workout|workouts|working out|exercise|exercises|exercising|training|routine|fitness plan|exercise plan|training plan|gym|home workout|workout routine|what exercise|which exercise|physical activity)\\b",
+        "\\bcan you suggest\\s+(a\\s+)?(workout|exercise|routine|training plan)\\b",
+        "\\bi need\\s+(a\\s+)?(workout|exercise plan|routine|training plan)\\b",
+        "\\bwhat exercises?\\b",
+        "\\bwhat should i do for exercise\\b"
+      ],
+      "responses": [
+        "I can give workout ideas once your main goal is selected."
+      ]
+    },
+    {
+      "tag": "meal_planning",
+      "type": "support",
+      "patterns": [
+        "\\b(meal planning|meal plan|planning meals|food|diet|eat|eating|meals|nutrition|meal prep|food plan|diet plan|calories|protein|breakfast|lunch|dinner|snacks|what to eat)\\b",
+        "\\bwhat should i eat\\b",
+        "\\bhelp me plan\\s+(my\\s+)?(meals|food|diet)\\b",
+        "\\bi need\\s+(a\\s+)?(meal plan|diet plan|food plan)\\b",
+        "\\bcan you help with\\s+(food|meals|nutrition|diet)\\b"
+      ],
+      "responses": [
+        "I can give meal planning advice once your main goal is selected."
+      ]
+    },
+    {
+      "tag": "rest_recovery",
+      "type": "support",
+      "patterns": [
+        "\\b(rest and recovery|rest|recovery|recover|recovering|sleep|sleeping|tired|sore|fatigue|exhausted|rest day|sleep better|muscle pain|body pain|aching|ache|aches|injury|overtraining|burnout)\\b",
+        "\\bi feel\\s+(tired|sore|exhausted|fatigued)\\b",
+        "\\bmy body is\\s+(sore|aching|tired)\\b",
+        "\\bi need\\s+(rest|recovery|sleep)\\b",
+        "\\bshould i rest\\b"
+      ],
+      "responses": [
+        "I can give rest and recovery advice once your main goal is selected."
+      ]
+    },
+    {
+      "tag": "thanks",
+      "type": "conversation",
+      "patterns": [
+        "\\b(thank you|thanks|thx|ty)\\b"
+      ],
+      "responses": [
+        "You are welcome {name}. Would you like me to help you with workout ideas, meal planning, or rest and recovery?",
+        "No problem {name}. You can choose workout ideas, meal planning, rest and recovery, explore another goal or exit.",
+        "Glad I could help {name}. What would you like to look at next?"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "type": "conversation",
+      "patterns": [
+        "^\\s*(exit|quit|bye|goodbye|good bye|see you|see ya|goodnight|good night|good)\\s*$"
+      ],
+      "responses": [
+        "Goodbye {name}. Keep taking small steps toward your goal.",
+        "Take care {name}. Small consistent actions can build real progress over time.",
+        "Goodbye {name}. Keep going at a pace that is safe and realistic for you."
+      ]
+    },
+    {
+      "tag": "fallback",
+      "type": "conversation",
+      "patterns": [],
+      "responses": [
+        "Sorry {name}, I did not understand that. You can choose: lose weight, gain weight, improve stamina, or get stronger. You can also use simple words like slim, fat, strong, strength, stamina, workout, food, or rest.",
+        "I am not sure I understood that {name}. Try choosing A, B, C, or D from the menu, or type your goal in simple words such as slim, bigger, stamina, or strong.",
+        "Sorry {name}, I could not match that to one of my options. You can type a goal, choose a menu letter, ask about workouts, meals, rest, or type exit to leave."
+      ]
+    }
+  ],
+  "goal_workout_responses": {
+    "lose_weight": "For losing weight:\n\n1. 🏋️ Strength train 3–5×/week.\n2. 🚶 Walk 8–12k steps/day.\n3. ❤️ Do cardio you enjoy, such as running, cycling, or incline walking.\n4. 🍗 Prioritise protein.\n5. 🍽️ Maintain a sustainable calorie deficit.",
+    "gain_weight": "For gaining weight:\n\n1. 🏋️ Strength train 3–5×/week.\n2. 🍽️ Eat in a small calorie surplus.\n3. 🍗 Get enough protein.\n4. 🚶 Stay active, but do not overdo cardio.\n5. 😴 Recover well so your body can build muscle.",
+    "get_stronger": "For getting stronger:\n\n💪 Main focus: Strength\n\n1. 🏋️ Lift heavy with safe form.\n2. 📈 Progressively overload by adding a little more weight or reps over time.\n3. 🦵 Focus on compound lifts such as squats, presses, rows, and deadlifts.\n4. ⏱️ Rest adequately between sets.\n5. 😴 Get enough sleep and protein for recovery.",
+    "improve_stamina": "For improving stamina:\n\n🫀 Main focus: Endurance\n\n1. ❤️ Do cardio consistently 2–5×/week.\n2. 🏃 Choose running, cycling, swimming, brisk walking, or rowing.\n3. 📈 Gradually increase time, distance, or pace.\n4. 🧘 Recover well between sessions.\n5. ✅ Stay consistent instead of doing too much at once."
+  },
+  "goal_meal_responses": {
+    "lose_weight": "🥗 Weight Loss Meal Planning\n\nPrioritise:\n\n1. 🍗 Lean proteins such as chicken breast, fish, eggs, tofu, or Greek yogurt.\n2. 🥦 Vegetables. Try to fill half your plate if possible.\n3. 🍎 Fruits, around 1–3 servings daily.\n4. 🌾 Whole grains in moderate portions, such as brown rice, oats, or wholemeal bread.\n5. 🥑 Healthy fats in smaller amounts, such as nuts, avocado, or olive oil.\n6. 💧 Plenty of water.",
+    "gain_weight": "🍚 Weight Gain Meal Planning\n\nPrioritise:\n\n1. 🍗 High-protein foods.\n2. 🍚 Carbohydrates such as rice, pasta, potatoes, oats, or bread.\n3. 🥑 Healthy fats such as nuts, nut butter, avocado, or olive oil.\n4. 🥛 Dairy such as milk, yogurt, or cheese if you tolerate it.\n5. 🍌 Calorie-dense snacks such as trail mix, smoothies, or peanut butter.",
+    "get_stronger": "💪 Strength Meal Planning\n\nPrioritise:\n\n1. 🍗 Protein spread throughout the day.\n2. 🍚 Complex carbohydrates to fuel workouts and recovery.\n3. 🥦 Vegetables and fruits for vitamins and minerals.\n4. 🥜 Healthy fats to support overall health and hormone production.\n5. 💧 Hydration and electrolytes.",
+    "improve_stamina": "🫀 Stamina Meal Planning\n\nPrioritise:\n\n1. 🍚 Carbohydrates as the main energy source.\n2. 🍗 Lean protein for recovery and muscle repair.\n3. 🍌 Fruits and vegetables for vitamins, minerals, and antioxidants.\n4. 🥜 Healthy fats to support longer exercise sessions.\n5. 💧 Water and electrolytes, especially during longer sessions."
+  },
+  "goal_rest_responses": {
+    "lose_weight": "🥗 Weight Loss Rest and Recovery\n\nPrioritise:\n\n1. 😴 Get 7–9 hours of sleep.\n2. 💤 Take 1–2 rest days per week.\n3. 🚶 Do active recovery such as walking, stretching, or light cycling.\n4. 💧 Stay hydrated.\n5. ⚖️ Avoid overly restrictive dieting to support recovery.",
+    "gain_weight": "🍚 Weight Gain Rest and Recovery\n\nPrioritise:\n\n1. 😴 Get 7–9 hours of sleep.\n2. 💤 Take rest days to allow muscles to grow.\n3. 🍽️ Eat enough calories to support recovery.\n4. 💧 Stay hydrated.\n5. 🧘 Do light mobility or stretching if you are sore.",
+    "get_stronger": "💪 Strength Rest and Recovery\n\nPrioritise:\n\n1. 😴 Get quality sleep because it supports strength gains.\n2. 💤 Rest 48–72 hours before training the same muscle group hard again.\n3. 🍽️ Eat protein and carbohydrates after training.\n4. 🧘 Do mobility work and warm-ups.\n5. 🚫 Avoid training to failure every session.",
+    "improve_stamina": "🫀 Stamina Rest and Recovery\n\nPrioritise:\n\n1. 😴 Get 7–9 hours of sleep.\n2. 🚶 Add easy recovery sessions between hard workouts.\n3. 💧 Drink water and replace electrolytes when needed.\n4. 🍚 Replenish carbohydrates after longer workouts.\n5. 📈 Increase training gradually to avoid overuse injuries."
+  },
+  "intro": "Hello {name}, nice to meet you. I am a simple fitness chatbot designed to provide general fitness advice. Type 'exit', 'quit', or 'bye' at any time to leave.",
+  "goal_question": "What is your main fitness goal? You can choose one of these: lose weight, gain weight, improve stamina, or get stronger.",
+  "follow_up_question": "Would you like me to help you with workout ideas, meal planning, or rest and recovery?"
+}
